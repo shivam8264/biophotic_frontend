@@ -44,7 +44,7 @@ const Solutions = () => {
 
     const fetchDistricts = async () => {
         try {
-            const response = await fetch('http://localhost:5000/api/agronova/districts');
+            const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/agronova/districts`);
             const data = await response.json();
             if (data.districts) {
                 setDistricts(data.districts);
@@ -56,7 +56,7 @@ const Solutions = () => {
 
     const fetchCrops = async () => {
         try {
-            const response = await fetch('http://localhost:5000/api/agronova/crops');
+            const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/agronova/crops`);
             const data = await response.json();
             if (data.crops) {
                 setCrops(data.crops);
@@ -72,7 +72,7 @@ const Solutions = () => {
         setLocationData(null);
         
         try {
-            const response = await fetch('http://localhost:5000/api/agronova/talukas', {
+            const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/agronova/talukas`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ district })
@@ -90,7 +90,7 @@ const Solutions = () => {
         setSelectedTaluka(taluka);
         
         try {
-            const response = await fetch('http://localhost:5000/api/agronova/location-data', {
+            const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/agronova/location-data`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -150,7 +150,7 @@ const Solutions = () => {
         if (activeModel === 'chlorosense') {
             setLoading(true);
             try {
-                const response = await fetch('http://localhost:5000/api/predict', {
+                const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/predict`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
@@ -205,7 +205,7 @@ const Solutions = () => {
                 console.log('Sending AgroNova data:', agroNovaData);
 
                 // Call AgroNova API
-                const response = await fetch('http://localhost:5000/api/agronova/analyze', {
+                const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/agronova/analyze`, {
                     method: 'POST',
                     headers: { 
                         'Content-Type': 'application/json',
