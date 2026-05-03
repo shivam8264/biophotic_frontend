@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import styles from './HomePage.module.css';
-import logo_image from '../../assets/Logo_Main_SoilSense.png';
+import logo_image from '../../assets/biophotic_logo_main.png';
 
 const HomePage = () => {
   const navigate = useNavigate();
@@ -22,9 +22,9 @@ const HomePage = () => {
         <div className={styles.navContainer}>
           <div className={styles.logo}>
             <span className={styles.logoIcon}>
-              <img src={logo_image} draggable="false" alt="SoilSense Logo" className={styles.logoImage} />
+              <img src={logo_image} draggable="false" alt="Biophotic Logo" className={styles.logoImage} />
             </span>
-            <span className={styles.logoText}>SoilSense</span>
+            <span className={styles.logoText}>Biophotic</span>
           </div>
           <ul className={styles.navLinks}>
             <li><a href="#home" className={styles.navLink}>Home</a></li>
@@ -42,11 +42,12 @@ const HomePage = () => {
       <section className={styles.hero} id="home">
         <div className={styles.heroOverlay}></div>
         <div className={styles.heroContent}>
+          <div className={styles.heroEyebrow}>AI Agriculture Intelligence</div>
           <h1 className={styles.heroTitle}>
-            AI-Powered Agriculture Intelligence
+            Precision Models for<br />Plant Health & Yield
           </h1>
           <p className={styles.heroSubtitle}>
-            Advanced machine learning models for plant health monitoring and crop optimization
+            Advanced machine learning systems for real-time plant health monitoring, seasonal analysis, and crop optimization
           </p>
           <div className={styles.heroButtons}>
             <button className={styles.primaryButton} onClick={() => navigate('/solutions')}>
@@ -59,7 +60,7 @@ const HomePage = () => {
         </div>
         <div className={styles.heroStats}>
           <div className={styles.statItem}>
-            <h3 className={styles.statNumber}>99%</h3>
+            <h3 className={styles.statNumber}>98%</h3>
             <p className={styles.statLabel}>Prediction Accuracy</p>
           </div>
           <div className={styles.statItem}>
@@ -67,8 +68,8 @@ const HomePage = () => {
             <p className={styles.statLabel}>Parameters Analyzed</p>
           </div>
           <div className={styles.statItem}>
-            <h3 className={styles.statNumber}>30%</h3>
-            <p className={styles.statLabel}>Yield Increase</p>
+            <h3 className={styles.statNumber}>99.97%</h3>
+            <p className={styles.statLabel}>ROC-AUC Score</p>
           </div>
         </div>
       </section>
@@ -77,15 +78,18 @@ const HomePage = () => {
       <section className={styles.features} id="features">
         <div className={styles.sectionContainer}>
           <div className={styles.sectionHeader}>
+            <span className={styles.sectionLabel}>Capabilities</span>
             <h2 className={styles.sectionTitle}>Advanced AI Models</h2>
             <p className={styles.sectionSubtitle}>
-              Cutting-edge machine learning solutions for modern agriculture
+              Cutting-edge machine learning solutions built for modern agriculture
             </p>
           </div>
 
           <div className={styles.featureGrid}>
             <div className={styles.featureCard}>
-              <div className={styles.featureIcon}>🔬</div>
+              <div className={styles.featureIconWrap}>
+                <span className={styles.featureIcon}>🔬</span>
+              </div>
               <h3 className={styles.featureTitle}>ChloroSense AI</h3>
               <p className={styles.featureDescription}>
                 Real-time plant health monitoring using multi-sensor data and electrochemical signals
@@ -96,7 +100,9 @@ const HomePage = () => {
             </div>
 
             <div className={styles.featureCard}>
-              <div className={styles.featureIcon}>🌾</div>
+              <div className={styles.featureIconWrap}>
+                <span className={styles.featureIcon}>🌾</span>
+              </div>
               <h3 className={styles.featureTitle}>AgroNova Pro</h3>
               <p className={styles.featureDescription}>
                 Seasonal behavior analysis and intercropping optimization for maximum yield
@@ -107,7 +113,9 @@ const HomePage = () => {
             </div>
 
             <div className={styles.featureCard}>
-              <div className={styles.featureIcon}>📊</div>
+              <div className={styles.featureIconWrap}>
+                <span className={styles.featureIcon}>📊</span>
+              </div>
               <h3 className={styles.featureTitle}>Predictive Analytics</h3>
               <p className={styles.featureDescription}>
                 Forecast crop performance and identify optimal planting strategies
@@ -118,7 +126,9 @@ const HomePage = () => {
             </div>
 
             <div className={styles.featureCard}>
-              <div className={styles.featureIcon}>🤖</div>
+              <div className={styles.featureIconWrap}>
+                <span className={styles.featureIcon}>🤖</span>
+              </div>
               <h3 className={styles.featureTitle}>AI Recommendations</h3>
               <p className={styles.featureDescription}>
                 Personalized actionable insights for irrigation, fertilization, and pest control
@@ -135,6 +145,7 @@ const HomePage = () => {
       <section className={styles.technologySection} id="solutions">
         <div className={styles.sectionContainer}>
           <div className={styles.sectionHeader}>
+            <span className={styles.sectionLabel}>Technology</span>
             <h2 className={styles.sectionTitle}>Advanced Technology</h2>
             <p className={styles.sectionSubtitle}>
               Our AI models combine sensor data, machine learning, and agricultural expertise
@@ -164,8 +175,8 @@ const HomePage = () => {
                     <div className={styles.techInfo}>
                       <h3 className={styles.techTitle}>Plant Health Prediction System</h3>
                       <p className={styles.techDescription}>
-                        ChloroSense AI analyzes 11 critical parameters including soil moisture, 
-                        nutrient levels, chlorophyll content, and electrochemical signals to 
+                        ChloroSense AI analyzes 11 critical parameters including soil moisture,
+                        nutrient levels, chlorophyll content, and electrochemical signals to
                         predict plant health with 99% accuracy.
                       </p>
                       <div className={styles.techFeatures}>
@@ -183,7 +194,7 @@ const HomePage = () => {
                         </div>
                         <div className={styles.techFeature}>
                           <span className={styles.featureIcon}>📈</span>
-                          <span>Health Score (0-100)</span>
+                          <span>Health Score (0–100)</span>
                         </div>
                       </div>
                       <div className={styles.techButtons}>
@@ -199,11 +210,11 @@ const HomePage = () => {
                       <div className={styles.visualCard}>
                         <h4>Parameters Monitored</h4>
                         <ul className={styles.parameterList}>
-                          <li>Soil Moisture & Temperature</li>
+                          <li>Soil Moisture &amp; Temperature</li>
                           <li>NPK Nutrient Levels</li>
                           <li>Chlorophyll Content</li>
                           <li>Electrochemical Signals</li>
-                          <li>Light Intensity & pH</li>
+                          <li>Light Intensity &amp; pH</li>
                           <li>Ambient Conditions</li>
                         </ul>
                       </div>
@@ -216,10 +227,10 @@ const HomePage = () => {
                 <div className={styles.tabPanel}>
                   <div className={styles.techContent}>
                     <div className={styles.techInfo}>
-                      <h3 className={styles.techTitle}>Seasonal & Intercropping Predictor</h3>
+                      <h3 className={styles.techTitle}>Seasonal &amp; Intercropping Predictor</h3>
                       <p className={styles.techDescription}>
-                        AgroNova Pro analyzes soil seasonal behavior and predicts optimal 
-                        intercropping combinations to maximize yield, reduce resource usage, 
+                        AgroNova Pro analyzes soil seasonal behavior and predicts optimal
+                        intercropping combinations to maximize yield, reduce resource usage,
                         and improve soil health.
                       </p>
                       <div className={styles.techFeatures}>
@@ -258,7 +269,7 @@ const HomePage = () => {
                           <li>Yield Prediction Models</li>
                           <li>Resource Optimization</li>
                           <li>Climate Adaptation</li>
-                          <li>Pest & Disease Forecast</li>
+                          <li>Pest &amp; Disease Forecast</li>
                         </ul>
                       </div>
                     </div>
@@ -274,28 +285,29 @@ const HomePage = () => {
       <section className={styles.howItWorks}>
         <div className={styles.sectionContainer}>
           <div className={styles.sectionHeader}>
+            <span className={styles.sectionLabel}>Process</span>
             <h2 className={styles.sectionTitle}>How It Works</h2>
             <p className={styles.sectionSubtitle}>
-              Three simple steps to transform your agricultural operations
+              Three steps to transform your agricultural operations
             </p>
           </div>
           <div className={styles.stepsContainer}>
             <div className={styles.step}>
-              <div className={styles.stepNumber}>1</div>
+              <div className={styles.stepNumber}>01</div>
               <h3 className={styles.stepTitle}>Input Parameters</h3>
               <p className={styles.stepDescription}>
                 Enter soil, crop, and environmental data through our intuitive interface
               </p>
             </div>
             <div className={styles.step}>
-              <div className={styles.stepNumber}>2</div>
+              <div className={styles.stepNumber}>02</div>
               <h3 className={styles.stepTitle}>AI Analysis</h3>
               <p className={styles.stepDescription}>
                 Our models process data using advanced machine learning algorithms
               </p>
             </div>
             <div className={styles.step}>
-              <div className={styles.stepNumber}>3</div>
+              <div className={styles.stepNumber}>03</div>
               <h3 className={styles.stepTitle}>Get Insights</h3>
               <p className={styles.stepDescription}>
                 Receive actionable recommendations and predictions for optimal results
@@ -311,8 +323,8 @@ const HomePage = () => {
           <div className={styles.footerContent}>
             <div className={styles.footerSection}>
               <div className={styles.logo}>
-                <img src={logo_image} alt="SoilSense Logo" className={styles.logoImageSmall} />
-                <span className={styles.logoText}>SoilSense</span>
+                <img src={logo_image} alt="Biophotic Logo" className={styles.logoImageSmall} />
+                <span className={styles.logoText}>Biophotic</span>
               </div>
               <p className={styles.footerDescription}>
                 Advanced AI solutions for sustainable agriculture and smart farming
@@ -340,17 +352,17 @@ const HomePage = () => {
             </div>
 
             <div className={styles.footerSection}>
-              <h4 className={styles.footerHeading}>Contact Us</h4>
+              <h4 className={styles.footerHeading}>Contact</h4>
               <ul className={styles.footerLinks}>
-                <li>📧 info@soilsense.com</li>
-                <li>📞 +91 9699499933</li>
-                <li>📍 Thane, Maharashtra - 400607</li>
+                <li>info@biophotic.com</li>
+                <li>+91 9699499933</li>
+                <li>Thane, Maharashtra — 400607</li>
               </ul>
             </div>
           </div>
 
           <div className={styles.footerBottom}>
-            <p>&copy; 2025 SoilSense AI Technologies. All rights reserved.</p>
+            <p>&copy; 2026 Biophotic AI Technologies. All rights reserved.</p>
             <div className={styles.legalLinks}>
               <a href="/privacy">Privacy Policy</a>
               <a href="/terms">Terms of Service</a>
