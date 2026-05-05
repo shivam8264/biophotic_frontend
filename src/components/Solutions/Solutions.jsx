@@ -140,11 +140,15 @@ const Solutions = () => {
     };
 
     const handleInputChange = (field, value) => {
-        setInputData(prev => ({
-            ...prev,
-            [field]: typeof value === 'boolean' ? value : (parseFloat(value) || 0)
-        }));
-    };
+    setInputData(prev => ({
+        ...prev,
+        [field]: typeof value === 'boolean'
+            ? value
+            : field === 'future_plan' || field === 'budget'
+                ? value
+                : (parseFloat(value) || 0)
+    }));
+};
 
     const handlePredict = async () => {
         if (activeModel === 'chlorosense') {
